@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body { background: #0B0F17; color: #E6EDF3; }
+
+.qv-card {
+  @apply rounded-lg border border-border bg-panel/80 p-4 shadow-[inset_0_0_0_1px_rgba(0,229,160,0.04)];
+}
+.qv-tag {
+  @apply inline-block px-2.5 py-0.5 rounded-full text-[11px] font-semibold tracking-wide border border-border;
+}
+.qv-tag.cheap { @apply text-accent border-accent/40 bg-accent/10; }
+.qv-tag.rich  { @apply text-danger border-danger/40 bg-danger/10; }
+.qv-tag.fair  { @apply text-warn  border-warn/40  bg-warn/10; }
